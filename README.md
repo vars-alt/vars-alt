@@ -102,21 +102,8 @@ Contributing to Iris through open-source development and work associated with it
 
 ---
 
-## 🏆 Other Experiences
 
-- **Robocon Nationals** — Participated in the national-level robotics competition, contributing to computer-vision-related work within the robotics team.
-- **ACM NITK** — Student chapter involvement in technical initiatives, community engagement and learning activities.
-- **180 Degrees Consulting, NITK** — Machine Learning Tech Engineer, contributing to AI-driven software development.
 
----
-
-## 🧰 Technologies
-
-**Languages:** Python, C++, SQL  
-**AI/ML:** PyTorch, Scikit-learn, Computer Vision, NLP, LLMs, RAG  
-**Security:** Adversarial ML, AI Security, Network Security, Security Evaluation  
-**Engineering:** FastAPI, React, Git, Linux, Docker, APIs  
-**Tools:** Power BI, Microsoft Power Platform, SharePoint, Copilot Studio
 
 ---
 
